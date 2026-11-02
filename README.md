@@ -85,14 +85,14 @@ You can check the file yourself first. Every release lists its hashes in `SHA256
 
 ```powershell
 # Windows
-Get-FileHash .\top-video-downloader_2.0.0_x64-setup.exe -Algorithm SHA256
+Get-FileHash .\top-video-downloader_2.0.1_x64-setup.exe -Algorithm SHA256
 ```
 
 ```bash
 # Linux (with SHA256SUMS next to the file)
 sha256sum --ignore-missing -c SHA256SUMS
 # macOS: compare the result with the file's line in SHA256SUMS
-shasum -a 256 top-video-downloader_2.0.0_aarch64.dmg
+shasum -a 256 top-video-downloader_2.0.1_aarch64.dmg
 ```
 
 After that, updates of the app and of yt-dlp are verified against an Ed25519 signature before they run.
