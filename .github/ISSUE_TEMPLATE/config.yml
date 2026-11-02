@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Support (Telegram)
+    url: https://t.me/topvideodownloader
+    about: Questions, bug reports and help with installation.
+  - name: Platform status (which sites work today)
+    url: https://top-video-downloader.com/status/
+    about: Results of the nightly check of 63 sites.
+  - name: Discussions
+    url: https://github.com/Betreazen/top-video-downloader-app/discussions
+    about: Public questions, ideas and reviews.
